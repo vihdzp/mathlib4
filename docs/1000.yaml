@@ -4207,7 +4207,7 @@ Q20971632:
 
 Q22952648:
   title: Uncountability of the continuum
-  decl: Cardinal.not_countable_real
+  decl: Real.uncountable
   authors: Floris van Doorn
 
 Q25099402:

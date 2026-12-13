@@ -107,7 +107,7 @@
     result: https://taucetiproject.org/docs/TauCeti/Analysis/Green/IndexOne.html#TauCeti.Green.green_ac_index_one
 22:
   title  : The Non-Denumerability of the Continuum
-  decl   : Cardinal.not_countable_real
+  decl   : Real.uncountable
   authors: Floris van Doorn
 23:
   title  : Formula for Pythagorean Triples

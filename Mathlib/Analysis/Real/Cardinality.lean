@@ -29,8 +29,8 @@ We conclude that all intervals with distinct endpoints have cardinality continuu
 ## Main statements
 
 * `Cardinal.mk_real : #ℝ = 𝔠`: the reals have cardinality continuum.
-* `Cardinal.not_countable_real`: the universal set of real numbers is not countable.
-  We can use this same proof to show that all the other sets in this file are not countable.
+* `Real.uncountable`: the real numbers are uncountable.
+  We can use this same proof to show that all the other sets in this file are uncountable.
 * 8 lemmas of the form `mk_Ixy_real` for `x,y ∈ {i,o,c}` state that intervals on the reals
   have cardinality continuum.
 
@@ -198,10 +198,11 @@ theorem mk_real : #ℝ = 𝔠 := by
 theorem mk_univ_real : #(Set.univ : Set ℝ) = 𝔠 := by rw [mk_univ, mk_real]
 
 /-- **Non-Denumerability of the Continuum**: The reals are not countable. -/
-instance : Uncountable ℝ := by
+instance _root_.Real.uncountable : Uncountable ℝ := by
   rw [← aleph0_lt_mk_iff, mk_real]
   exact aleph0_lt_continuum
 
+@[deprecated Real.uncountable +typeChanged (since := "2026-12-13")]
 theorem not_countable_real : ¬(Set.univ : Set ℝ).Countable :=
   not_countable_univ
 
